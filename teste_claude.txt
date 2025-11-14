@@ -1,0 +1,5 @@
+Olá! Este arquivo foi criado pelo Claude Code.
+
+Você está em: /home/user/morrison
+
+Este arquivo foi criado AQUI neste diretório!
